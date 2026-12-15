@@ -1,0 +1,32 @@
+# Agent workflow
+langgraph
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+tensorflow
+
+# Manual retrieval and answering
+openai
+python-dotenv
+requests
+faiss-cpu
+pymupdf
+pillow
+tiktoken
+internetarchive
+pytesseract
+pdf2image
+
+# Dashboard
+streamlit
+altair
+joblib
+pyarrow
+
+# Optional: cloud storage variant, offline voice input
+# pymongo[srv]
+# boto3
+# faster-whisper

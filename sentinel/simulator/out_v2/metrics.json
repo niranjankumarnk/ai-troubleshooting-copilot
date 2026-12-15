@@ -1,0 +1,21 @@
+{
+ "auc": 0.995,
+ "pr_auc": 0.852,
+ "test_prevalence": 0.0239,
+ "split": "held-out devices + held-out time (see split.json)",
+ "features": [
+  "utilization",
+  "battery_health",
+  "temperature",
+  "calibration_drift",
+  "alarm_count_1h",
+  "network_disconnects",
+  "backup_devices",
+  "alarms_24h",
+  "temp_24h",
+  "batt_slope",
+  "drift_24h",
+  "net_24h"
+ ],
+ "train_rows": 400000
+}

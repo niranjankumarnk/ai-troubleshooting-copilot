@@ -1,0 +1,52 @@
+{
+ "slice": "30 held-out devices, 29 held-out days (after 2026-07-30)",
+ "operating_points": [
+  {
+   "threshold": 0.3,
+   "alerts_per_day": 1.41,
+   "events": 11,
+   "caught": 11,
+   "recall": 1.0,
+   "median_lead_hours": 48.0
+  },
+  {
+   "threshold": 0.5,
+   "alerts_per_day": 1.41,
+   "events": 11,
+   "caught": 11,
+   "recall": 1.0,
+   "median_lead_hours": 48.0
+  },
+  {
+   "threshold": 0.7,
+   "alerts_per_day": 1.31,
+   "events": 11,
+   "caught": 11,
+   "recall": 1.0,
+   "median_lead_hours": 48.0
+  },
+  {
+   "threshold": 0.9,
+   "alerts_per_day": 1.28,
+   "events": 11,
+   "caught": 10,
+   "recall": 0.91,
+   "median_lead_hours": 48.0
+  }
+ ],
+ "chosen_threshold": 0.5,
+ "reactive": {
+  "failures": 11,
+  "unplanned_downtime_hours": 76.9,
+  "mean_downtime_per_failure_h": 7.0
+ },
+ "predictive": {
+  "failures_caught_early": 11,
+  "recall": 1.0,
+  "median_lead_hours": 48.0,
+  "alerts_per_day": 1.41,
+  "downtime_hours": 22.0,
+  "downtime_avoided_hours": 54.9,
+  "planned_service_hours_per_catch": 2.0
+ }
+}

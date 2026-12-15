@@ -1,0 +1,58 @@
+[
+  {
+    "serial": "DEV-1008",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "department": "Telemetry",
+    "archetype": "power_fault",
+    "maude_problem": "Failure to Power Up",
+    "failure_time": "2026-10-06T07:19:40.660814"
+  },
+  {
+    "serial": "DEV-1020",
+    "device_type": "Philips IntelliVue MP2",
+    "department": "Med-Surg",
+    "archetype": "power_fault",
+    "maude_problem": "Failure to Power Up",
+    "failure_time": "2026-10-05T08:00:27.162551"
+  },
+  {
+    "serial": "DEV-1032",
+    "device_type": "Bear 1000 Ventilator",
+    "department": "ICU",
+    "archetype": "power_fault",
+    "maude_problem": "Failure to Power Up",
+    "failure_time": "2026-10-08T17:51:55.151988"
+  },
+  {
+    "serial": "DEV-1036",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "department": "Med-Surg",
+    "archetype": "alarm_system_fault",
+    "maude_problem": "Device Alarm System",
+    "failure_time": "2026-10-13T07:38:14.842232"
+  },
+  {
+    "serial": "DEV-1039",
+    "device_type": "Philips IntelliVue MP5",
+    "department": "Radiology",
+    "archetype": "alarm_system_fault",
+    "maude_problem": "Device Alarm System",
+    "failure_time": "2026-10-04T15:16:56.516675"
+  },
+  {
+    "serial": "DEV-1044",
+    "device_type": "GE Logiq 400",
+    "department": "ICU",
+    "archetype": "power_fault",
+    "maude_problem": "Failure to Power Up",
+    "failure_time": "2026-10-07T12:33:09.121311"
+  },
+  {
+    "serial": "DEV-1054",
+    "device_type": "Philips IntelliVue MP2",
+    "department": "ICU",
+    "archetype": "power_fault",
+    "maude_problem": "Failure to Power Up",
+    "failure_time": "2026-10-06T12:30:14.012482"
+  }
+]

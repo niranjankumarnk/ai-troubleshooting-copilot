@@ -1,0 +1,1597 @@
+[
+  {
+    "serial": "DEV-1000",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "ED",
+    "install_year": 2021,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 409",
+    "utilization_hours_per_day": 14,
+    "maintenance_history": [
+      {
+        "date": "2026-02-17",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-11-27",
+        "action": "Calibration check",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-09-05",
+        "action": "Electrical safety test",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-07-04",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-02-17"
+  },
+  {
+    "serial": "DEV-1001",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "ICU",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 510",
+    "utilization_hours_per_day": 21,
+    "maintenance_history": [
+      {
+        "date": "2026-04-08",
+        "action": "Electrical safety test",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2026-02-15",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-09-11",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2026-04-08"
+  },
+  {
+    "serial": "DEV-1002",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "Telemetry",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 234",
+    "utilization_hours_per_day": 20,
+    "maintenance_history": [
+      {
+        "date": "2025-09-24",
+        "action": "Firmware update",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-08-12",
+        "action": "Electrical safety test",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-07-16",
+        "action": "Firmware update",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2024-12-03",
+        "action": "Calibration check",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2025-09-24"
+  },
+  {
+    "serial": "DEV-1003",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "Telemetry",
+    "install_year": 2015,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 240",
+    "utilization_hours_per_day": 19,
+    "maintenance_history": [
+      {
+        "date": "2026-05-04",
+        "action": "Calibration check",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2025-11-22",
+        "action": "Calibration check",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-04-08",
+        "action": "Calibration check",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2026-05-04"
+  },
+  {
+    "serial": "DEV-1004",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "ED",
+    "install_year": 2015,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 140",
+    "utilization_hours_per_day": 17,
+    "maintenance_history": [
+      {
+        "date": "2025-06-08",
+        "action": "Battery replacement",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2025-02-23",
+        "action": "Battery replacement",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-04-13",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2025-06-08"
+  },
+  {
+    "serial": "DEV-1005",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Med-Surg",
+    "install_year": 2021,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 135",
+    "utilization_hours_per_day": 11,
+    "maintenance_history": [
+      {
+        "date": "2026-07-24",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-06-14",
+        "action": "Electrical safety test",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2026-07-24"
+  },
+  {
+    "serial": "DEV-1006",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "ED",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 328",
+    "utilization_hours_per_day": 17,
+    "maintenance_history": [
+      {
+        "date": "2025-08-08",
+        "action": "Battery replacement",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2025-06-26",
+        "action": "Electrical safety test",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2025-08-08"
+  },
+  {
+    "serial": "DEV-1007",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "Med-Surg",
+    "install_year": 2015,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 525",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2025-12-15",
+        "action": "Firmware update",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-12-04",
+        "action": "Electrical safety test",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-06-23",
+        "action": "Battery replacement",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2025-12-15"
+  },
+  {
+    "serial": "DEV-1008",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "Telemetry",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 112",
+    "utilization_hours_per_day": 18,
+    "maintenance_history": [
+      {
+        "date": "2026-03-11",
+        "action": "Firmware update",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2026-01-11",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2025-12-15",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-05-10",
+        "action": "Firmware update",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2026-03-11"
+  },
+  {
+    "serial": "DEV-1009",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "Radiology",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 307",
+    "utilization_hours_per_day": 7,
+    "maintenance_history": [
+      {
+        "date": "2026-05-05",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2026-03-27",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-01-24",
+        "action": "Calibration check",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-10-09",
+        "action": "Calibration check",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2026-05-05"
+  },
+  {
+    "serial": "DEV-1010",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Telemetry",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 511",
+    "utilization_hours_per_day": 19,
+    "maintenance_history": [
+      {
+        "date": "2026-03-28",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2025-07-28",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2025-05-09",
+        "action": "Electrical safety test",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2025-01-23",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-03-28"
+  },
+  {
+    "serial": "DEV-1011",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "ICU",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 440",
+    "utilization_hours_per_day": 23,
+    "maintenance_history": [
+      {
+        "date": "2024-07-25",
+        "action": "Firmware update",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-04-01",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2024-07-25"
+  },
+  {
+    "serial": "DEV-1012",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Telemetry",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 330",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2026-03-05",
+        "action": "Firmware update",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2026-02-22",
+        "action": "Battery replacement",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2024-04-12",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2026-03-05"
+  },
+  {
+    "serial": "DEV-1013",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "Med-Surg",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 334",
+    "utilization_hours_per_day": 11,
+    "maintenance_history": [
+      {
+        "date": "2025-11-22",
+        "action": "Firmware update",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2024-08-24",
+        "action": "Battery replacement",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2025-11-22"
+  },
+  {
+    "serial": "DEV-1014",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "ICU",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 130",
+    "utilization_hours_per_day": 23,
+    "maintenance_history": [
+      {
+        "date": "2026-05-03",
+        "action": "Battery replacement",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2026-03-08",
+        "action": "Battery replacement",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-09-20",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-09-19",
+        "action": "Electrical safety test",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2026-05-03"
+  },
+  {
+    "serial": "DEV-1015",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "Telemetry",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 127",
+    "utilization_hours_per_day": 21,
+    "maintenance_history": [
+      {
+        "date": "2024-10-21",
+        "action": "Electrical safety test",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-05-17",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2024-10-21"
+  },
+  {
+    "serial": "DEV-1016",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Telemetry",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 530",
+    "utilization_hours_per_day": 18,
+    "maintenance_history": [
+      {
+        "date": "2026-03-15",
+        "action": "Battery replacement",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-04-09",
+        "action": "Firmware update",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2026-03-15"
+  },
+  {
+    "serial": "DEV-1017",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "ED",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 428",
+    "utilization_hours_per_day": 16,
+    "maintenance_history": [
+      {
+        "date": "2026-07-21",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-12-22",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-11-11",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-06-09",
+        "action": "Battery replacement",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2026-07-21"
+  },
+  {
+    "serial": "DEV-1018",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Telemetry",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 429",
+    "utilization_hours_per_day": 18,
+    "maintenance_history": [
+      {
+        "date": "2025-09-28",
+        "action": "Battery replacement",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-08-22",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-04-19",
+        "action": "Firmware update",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2025-09-28"
+  },
+  {
+    "serial": "DEV-1019",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "ICU",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 102",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2026-05-04",
+        "action": "Battery replacement",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-07-17",
+        "action": "Battery replacement",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-08-03",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-05-09",
+        "action": "Electrical safety test",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-05-04"
+  },
+  {
+    "serial": "DEV-1020",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "Med-Surg",
+    "install_year": 2023,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 106",
+    "utilization_hours_per_day": 14,
+    "maintenance_history": [
+      {
+        "date": "2026-04-23",
+        "action": "Electrical safety test",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-04-08",
+        "action": "Battery replacement",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2024-05-08",
+        "action": "Electrical safety test",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2026-04-23"
+  },
+  {
+    "serial": "DEV-1021",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "NICU",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 326",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2026-05-27",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2026-01-15",
+        "action": "Battery replacement",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-03-23",
+        "action": "Firmware update",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2025-02-12",
+        "action": "Firmware update",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2026-05-27"
+  },
+  {
+    "serial": "DEV-1022",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "Telemetry",
+    "install_year": 2022,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 517",
+    "utilization_hours_per_day": 19,
+    "maintenance_history": [
+      {
+        "date": "2025-05-24",
+        "action": "Battery replacement",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2025-04-19",
+        "action": "Firmware update",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2025-05-24"
+  },
+  {
+    "serial": "DEV-1023",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "OR",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 235",
+    "utilization_hours_per_day": 8,
+    "maintenance_history": [
+      {
+        "date": "2026-05-01",
+        "action": "Electrical safety test",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2026-04-14",
+        "action": "Firmware update",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-05-26",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2026-05-01"
+  },
+  {
+    "serial": "DEV-1024",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "ED",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 222",
+    "utilization_hours_per_day": 16,
+    "maintenance_history": [
+      {
+        "date": "2025-06-08",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-11-20",
+        "action": "Battery replacement",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-06-15",
+        "action": "Calibration check",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2025-06-08"
+  },
+  {
+    "serial": "DEV-1025",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Telemetry",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 328",
+    "utilization_hours_per_day": 21,
+    "maintenance_history": [
+      {
+        "date": "2025-10-23",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-08-22",
+        "action": "Calibration check",
+        "technician": "Tech-7"
+      }
+    ],
+    "last_pm_date": "2025-10-23"
+  },
+  {
+    "serial": "DEV-1026",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "Med-Surg",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 517",
+    "utilization_hours_per_day": 14,
+    "maintenance_history": [
+      {
+        "date": "2025-08-04",
+        "action": "Battery replacement",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-12-26",
+        "action": "Calibration check",
+        "technician": "Tech-4"
+      }
+    ],
+    "last_pm_date": "2025-08-04"
+  },
+  {
+    "serial": "DEV-1027",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "Med-Surg",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 529",
+    "utilization_hours_per_day": 12,
+    "maintenance_history": [
+      {
+        "date": "2026-04-24",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-04-01",
+        "action": "Firmware update",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-12-13",
+        "action": "Calibration check",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-04-24"
+  },
+  {
+    "serial": "DEV-1028",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "ICU",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 324",
+    "utilization_hours_per_day": 24,
+    "maintenance_history": [
+      {
+        "date": "2026-01-18",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-08-27",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2024-05-22",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2026-01-18"
+  },
+  {
+    "serial": "DEV-1029",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "Med-Surg",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 503",
+    "utilization_hours_per_day": 13,
+    "maintenance_history": [
+      {
+        "date": "2026-02-26",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2026-01-08",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-12-12",
+        "action": "Calibration check",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-08-17",
+        "action": "Firmware update",
+        "technician": "Tech-9"
+      }
+    ],
+    "last_pm_date": "2026-02-26"
+  },
+  {
+    "serial": "DEV-1030",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "OR",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 118",
+    "utilization_hours_per_day": 11,
+    "maintenance_history": [
+      {
+        "date": "2025-06-02",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-03-20",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2025-06-02"
+  },
+  {
+    "serial": "DEV-1031",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "Med-Surg",
+    "install_year": 2015,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 318",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2026-02-17",
+        "action": "Firmware update",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2025-08-06",
+        "action": "Firmware update",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2026-02-17"
+  },
+  {
+    "serial": "DEV-1032",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "ICU",
+    "install_year": 2023,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 127",
+    "utilization_hours_per_day": 21,
+    "maintenance_history": [
+      {
+        "date": "2026-01-09",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-05-23",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-10-27",
+        "action": "Electrical safety test",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-06-25",
+        "action": "Calibration check",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-01-09"
+  },
+  {
+    "serial": "DEV-1033",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "NICU",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 137",
+    "utilization_hours_per_day": 23,
+    "maintenance_history": [
+      {
+        "date": "2025-02-19",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-05-28",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2025-02-19"
+  },
+  {
+    "serial": "DEV-1034",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "Radiology",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 522",
+    "utilization_hours_per_day": 8,
+    "maintenance_history": [
+      {
+        "date": "2025-11-06",
+        "action": "Firmware update",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2025-01-11",
+        "action": "Calibration check",
+        "technician": "Tech-7"
+      }
+    ],
+    "last_pm_date": "2025-11-06"
+  },
+  {
+    "serial": "DEV-1035",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "Med-Surg",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 130",
+    "utilization_hours_per_day": 12,
+    "maintenance_history": [
+      {
+        "date": "2026-07-19",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2025-03-01",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2024-10-09",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-05-28",
+        "action": "Battery replacement",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2026-07-19"
+  },
+  {
+    "serial": "DEV-1036",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "Med-Surg",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 430",
+    "utilization_hours_per_day": 11,
+    "maintenance_history": [
+      {
+        "date": "2024-09-04",
+        "action": "Calibration check",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2024-08-11",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2024-09-04"
+  },
+  {
+    "serial": "DEV-1037",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "ICU",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 513",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2025-10-08",
+        "action": "Battery replacement",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-04-28",
+        "action": "Firmware update",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2025-10-08"
+  },
+  {
+    "serial": "DEV-1038",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "Radiology",
+    "install_year": 2016,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 522",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2026-06-10",
+        "action": "Electrical safety test",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2026-03-04",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-06-10"
+  },
+  {
+    "serial": "DEV-1039",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Radiology",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 317",
+    "utilization_hours_per_day": 7,
+    "maintenance_history": [
+      {
+        "date": "2025-10-24",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-05-16",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-11-10",
+        "action": "Calibration check",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2025-10-24"
+  },
+  {
+    "serial": "DEV-1040",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "Telemetry",
+    "install_year": 2022,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 124",
+    "utilization_hours_per_day": 19,
+    "maintenance_history": [
+      {
+        "date": "2025-01-15",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-10-15",
+        "action": "Firmware update",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-06-14",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2025-01-15"
+  },
+  {
+    "serial": "DEV-1041",
+    "device_type": "GE Dash 4000",
+    "manual_family": "Dash",
+    "department": "Radiology",
+    "install_year": 2021,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 307",
+    "utilization_hours_per_day": 9,
+    "maintenance_history": [
+      {
+        "date": "2026-07-27",
+        "action": "Electrical safety test",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2026-06-03",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2026-04-02",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2026-02-06",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-07-27"
+  },
+  {
+    "serial": "DEV-1042",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "OR",
+    "install_year": 2015,
+    "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 421",
+    "utilization_hours_per_day": 8,
+    "maintenance_history": [
+      {
+        "date": "2025-09-07",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-10-14",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2025-09-07"
+  },
+  {
+    "serial": "DEV-1043",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "OR",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 303",
+    "utilization_hours_per_day": 8,
+    "maintenance_history": [
+      {
+        "date": "2026-02-18",
+        "action": "Electrical safety test",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2025-10-10",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2024-10-13",
+        "action": "Electrical safety test",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2026-02-18"
+  },
+  {
+    "serial": "DEV-1044",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "ICU",
+    "install_year": 2022,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 214",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2025-10-19",
+        "action": "Calibration check",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-02-03",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-11-15",
+        "action": "Calibration check",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2024-06-13",
+        "action": "Firmware update",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2025-10-19"
+  },
+  {
+    "serial": "DEV-1045",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "ED",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 102",
+    "utilization_hours_per_day": 18,
+    "maintenance_history": [
+      {
+        "date": "2025-01-08",
+        "action": "Electrical safety test",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-06-13",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2025-01-08"
+  },
+  {
+    "serial": "DEV-1046",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "Radiology",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 501",
+    "utilization_hours_per_day": 9,
+    "maintenance_history": [
+      {
+        "date": "2026-03-01",
+        "action": "Battery replacement",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2024-05-01",
+        "action": "Battery replacement",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-03-01"
+  },
+  {
+    "serial": "DEV-1047",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "Med-Surg",
+    "install_year": 2022,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 332",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2026-07-10",
+        "action": "Calibration check",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2026-01-09",
+        "action": "Firmware update",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-06-11",
+        "action": "Calibration check",
+        "technician": "Tech-9"
+      }
+    ],
+    "last_pm_date": "2026-07-10"
+  },
+  {
+    "serial": "DEV-1048",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "ED",
+    "install_year": 2022,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 201",
+    "utilization_hours_per_day": 15,
+    "maintenance_history": [
+      {
+        "date": "2026-06-08",
+        "action": "Electrical safety test",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-08-16",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-06-19",
+        "action": "Battery replacement",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-05-23",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-06-08"
+  },
+  {
+    "serial": "DEV-1049",
+    "device_type": "GE MAC 1200",
+    "manual_family": "MAC1200",
+    "department": "Telemetry",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 221",
+    "utilization_hours_per_day": 19,
+    "maintenance_history": [
+      {
+        "date": "2026-01-25",
+        "action": "Electrical safety test",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2025-02-28",
+        "action": "Firmware update",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-01-25"
+  },
+  {
+    "serial": "DEV-1050",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "NICU",
+    "install_year": 2021,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 338",
+    "utilization_hours_per_day": 24,
+    "maintenance_history": [
+      {
+        "date": "2026-07-03",
+        "action": "Battery replacement",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2025-12-03",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2026-07-03"
+  },
+  {
+    "serial": "DEV-1051",
+    "device_type": "Ohmeda 7000 Anesthesia",
+    "manual_family": "Ohmeda",
+    "department": "Telemetry",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 306",
+    "utilization_hours_per_day": 18,
+    "maintenance_history": [
+      {
+        "date": "2026-07-06",
+        "action": "Calibration check",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2026-06-03",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2025-09-20",
+        "action": "Electrical safety test",
+        "technician": "Tech-5"
+      },
+      {
+        "date": "2024-08-20",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-2"
+      }
+    ],
+    "last_pm_date": "2026-07-06"
+  },
+  {
+    "serial": "DEV-1052",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "Med-Surg",
+    "install_year": 2020,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 226",
+    "utilization_hours_per_day": 14,
+    "maintenance_history": [
+      {
+        "date": "2026-07-18",
+        "action": "Calibration check",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-12-17",
+        "action": "Calibration check",
+        "technician": "Tech-5"
+      }
+    ],
+    "last_pm_date": "2026-07-18"
+  },
+  {
+    "serial": "DEV-1053",
+    "device_type": "Bear 1000 Ventilator",
+    "manual_family": "Bear1000",
+    "department": "Med-Surg",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 339",
+    "utilization_hours_per_day": 11,
+    "maintenance_history": [
+      {
+        "date": "2025-11-06",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-06-27",
+        "action": "Firmware update",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-05-15",
+        "action": "Battery replacement",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2025-11-06"
+  },
+  {
+    "serial": "DEV-1054",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "ICU",
+    "install_year": 2017,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 329",
+    "utilization_hours_per_day": 22,
+    "maintenance_history": [
+      {
+        "date": "2024-12-13",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2024-10-18",
+        "action": "Electrical safety test",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2024-12-13"
+  },
+  {
+    "serial": "DEV-1055",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "ED",
+    "install_year": 2018,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 139",
+    "utilization_hours_per_day": 17,
+    "maintenance_history": [
+      {
+        "date": "2025-07-24",
+        "action": "Electrical safety test",
+        "technician": "Tech-8"
+      },
+      {
+        "date": "2025-03-16",
+        "action": "Battery replacement",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2024-11-23",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      },
+      {
+        "date": "2024-09-28",
+        "action": "Electrical safety test",
+        "technician": "Tech-9"
+      }
+    ],
+    "last_pm_date": "2025-07-24"
+  },
+  {
+    "serial": "DEV-1056",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "Med-Surg",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 209",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2026-02-28",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2024-06-06",
+        "action": "Firmware update",
+        "technician": "Tech-8"
+      }
+    ],
+    "last_pm_date": "2026-02-28"
+  },
+  {
+    "serial": "DEV-1057",
+    "device_type": "Philips IntelliVue MP2",
+    "manual_family": "IntelliVue",
+    "department": "OR",
+    "install_year": 2019,
+    "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 335",
+    "utilization_hours_per_day": 9,
+    "maintenance_history": [
+      {
+        "date": "2026-05-14",
+        "action": "Calibration check",
+        "technician": "Tech-1"
+      },
+      {
+        "date": "2026-04-18",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2026-01-06",
+        "action": "Calibration check",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-02-08",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-3"
+      }
+    ],
+    "last_pm_date": "2026-05-14"
+  },
+  {
+    "serial": "DEV-1058",
+    "device_type": "Philips IntelliVue MP5",
+    "manual_family": "IntelliVue",
+    "department": "ED",
+    "install_year": 2021,
+    "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 234",
+    "utilization_hours_per_day": 16,
+    "maintenance_history": [
+      {
+        "date": "2026-02-08",
+        "action": "Battery replacement",
+        "technician": "Tech-7"
+      },
+      {
+        "date": "2026-01-19",
+        "action": "Annual preventive maintenance",
+        "technician": "Tech-4"
+      },
+      {
+        "date": "2025-09-12",
+        "action": "Firmware update",
+        "technician": "Tech-6"
+      },
+      {
+        "date": "2024-06-07",
+        "action": "Firmware update",
+        "technician": "Tech-1"
+      }
+    ],
+    "last_pm_date": "2026-02-08"
+  },
+  {
+    "serial": "DEV-1059",
+    "device_type": "GE Logiq 400",
+    "manual_family": "Logiq",
+    "department": "OR",
+    "install_year": 2024,
+    "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 118",
+    "utilization_hours_per_day": 10,
+    "maintenance_history": [
+      {
+        "date": "2025-10-27",
+        "action": "Battery replacement",
+        "technician": "Tech-9"
+      },
+      {
+        "date": "2025-04-11",
+        "action": "Calibration check",
+        "technician": "Tech-2"
+      },
+      {
+        "date": "2025-01-08",
+        "action": "Electrical safety test",
+        "technician": "Tech-6"
+      }
+    ],
+    "last_pm_date": "2025-10-27"
+  }
+]

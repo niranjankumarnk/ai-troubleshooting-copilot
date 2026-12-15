@@ -1,0 +1,165 @@
+work_order_id,device_id,fault,detected_time,failure_time,technician_action,component_replaced,downtime_hours,recommendation_correct,returned_to_service
+WO-00001,MON-RADI-0020,battery_degradation,2026-05-16T16:30:00,2026-05-16T13:30:00,Battery inspection and replacement,Battery module,5.5,True,True
+WO-00002,ECG-ICU-0016,battery_degradation,2026-05-16T20:45:00,2026-05-16T19:00:00,Battery inspection and replacement,Battery module,3.8,True,True
+WO-00003,VNT-OR-0014,cooling_degradation,2026-05-17T07:15:00,2026-05-17T00:45:00,Cooling system service,Cooling fan,12.0,True,True
+WO-00004,USD-ICU-0016,cooling_degradation,2026-05-18T21:15:00,2026-05-18T15:30:00,Cooling system service,Cooling fan,11.2,True,True
+WO-00005,VNT-ED-0012,power_supply_fault,2026-05-19T21:30:00,2026-05-19T15:00:00,Power-supply isolation and swap,Power supply unit,9.0,True,True
+WO-00006,ANE-ED-0010,power_supply_fault,2026-05-20T10:30:00,2026-05-20T07:00:00,Power-supply isolation and swap,Power supply unit,6.0,True,True
+WO-00007,ANE-ED-0017,cooling_degradation,2026-05-22T15:45:00,2026-05-22T12:30:00,Cooling system service,Cooling fan,6.0,True,True
+WO-00008,USD-RADI-0018,network_fault,2026-05-29T23:15:00,2026-05-29T15:45:00,Network interface reseat/replace,Network interface board,8.5,True,True
+WO-00009,MON-ICU-0004,sensor_drift,2026-05-31T11:00:00,2026-05-31T06:15:00,Sensor recalibration and replacement,Sensor assembly,7.2,True,True
+WO-00010,MON-RADI-0017,battery_degradation,2026-05-31T23:30:00,2026-05-31T21:30:00,Battery inspection and replacement,Battery module,4.8,True,True
+WO-00011,USD-ICU-0020,network_fault,2026-06-01T05:00:00,2026-06-01T01:45:00,Network interface reseat/replace,Network interface board,8.5,False,True
+WO-00012,USD-ED-0008,network_fault,2026-06-01T09:15:00,2026-06-01T05:15:00,Network interface reseat/replace,Network interface board,5.2,True,True
+WO-00013,MON-RADI-0013,calibration_failure,2026-06-03T16:00:00,2026-06-03T11:00:00,Full recalibration,Calibration module,7.2,True,True
+WO-00014,MON-MEDS-0016,network_fault,2026-06-04T02:30:00,2026-06-03T21:00:00,Network interface reseat/replace,Network interface board,11.2,False,True
+WO-00015,ANE-MEDS-0016,cooling_degradation,2026-06-04T08:30:00,2026-06-04T02:30:00,Cooling system service,Cooling fan,11.2,True,True
+WO-00016,MON-RADI-0017,,2026-06-05T04:15:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00017,USD-RADI-0007,cooling_degradation,2026-06-05T11:30:00,2026-06-05T10:15:00,Cooling system service,Cooling fan,4.2,False,True
+WO-00018,ANE-ICU-0003,,2026-06-06T11:15:00,,Scheduled preventive maintenance,,2.0,True,True
+WO-00019,USD-ICU-0020,network_fault,2026-06-06T23:30:00,2026-06-06T19:45:00,Network interface reseat/replace,Network interface board,9.0,True,True
+WO-00020,MON-RADI-0001,sensor_drift,2026-06-07T14:30:00,2026-06-07T08:00:00,Sensor recalibration and replacement,Sensor assembly,10.8,True,True
+WO-00021,USD-ED-0010,,2026-06-08T11:30:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00022,ANE-ICU-0006,,2026-06-09T05:45:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00023,ECG-RADI-0017,sensor_drift,2026-06-09T18:00:00,2026-06-09T11:45:00,Sensor recalibration and replacement,Sensor assembly,8.0,True,True
+WO-00024,ECG-ICU-0007,,2026-06-10T09:15:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00025,ANE-MEDS-0019,,2026-06-10T14:45:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00026,USD-MEDS-0013,,2026-06-11T01:45:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00027,ANE-RADI-0011,calibration_failure,2026-06-11T15:00:00,2026-06-11T09:45:00,Full recalibration,Calibration module,6.2,True,True
+WO-00028,USD-RADI-0007,cooling_degradation,2026-06-11T21:30:00,2026-06-11T14:45:00,Cooling system service,Cooling fan,10.8,True,True
+WO-00029,ANE-ED-0017,,2026-06-11T21:15:00,,Scheduled preventive maintenance,,1.3,True,True
+WO-00030,MON-MEDS-0016,network_fault,2026-06-13T15:15:00,2026-06-13T10:30:00,Network interface reseat/replace,Network interface board,8.8,False,True
+WO-00031,MON-OR-0019,sensor_drift,2026-06-14T00:30:00,2026-06-13T20:00:00,Sensor recalibration and replacement,Sensor assembly,7.2,True,True
+WO-00032,MON-OR-0005,network_fault,2026-06-14T06:45:00,2026-06-14T00:00:00,Network interface reseat/replace,Network interface board,8.5,True,True
+WO-00033,MON-RADI-0006,network_fault,2026-06-14T11:00:00,2026-06-14T07:45:00,Network interface reseat/replace,Network interface board,5.5,False,True
+WO-00034,VNT-RADI-0008,battery_degradation,2026-06-16T05:00:00,2026-06-15T22:00:00,Battery inspection and replacement,Battery module,9.5,False,True
+WO-00035,USD-ED-0008,power_supply_fault,2026-06-16T20:30:00,2026-06-16T15:00:00,Power-supply isolation and swap,Power supply unit,6.5,True,True
+WO-00036,USD-ICU-0001,,2026-06-16T15:15:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00037,VNT-ICU-0019,,2026-06-17T09:00:00,,Scheduled preventive maintenance,,0.7,True,True
+WO-00038,ECG-MEDS-0008,cooling_degradation,2026-06-18T02:30:00,2026-06-17T23:00:00,Cooling system service,Cooling fan,7.2,True,True
+WO-00039,VNT-ED-0015,,2026-06-18T15:15:00,,Scheduled preventive maintenance,,1.6,True,True
+WO-00040,ANE-ED-0017,power_supply_fault,2026-06-19T09:00:00,2026-06-19T07:30:00,Power-supply isolation and swap,Power supply unit,5.0,False,True
+WO-00041,VNT-RADI-0016,,2026-06-20T09:30:00,,Scheduled preventive maintenance,,1.2,True,True
+WO-00042,ANE-MEDS-0001,,2026-06-20T10:45:00,,Scheduled preventive maintenance,,1.4,True,True
+WO-00043,MON-OR-0002,sensor_drift,2026-06-21T01:30:00,2026-06-20T21:00:00,Sensor recalibration and replacement,Sensor assembly,5.5,True,True
+WO-00044,ECG-ICU-0013,,2026-06-21T02:15:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00045,ECG-RADI-0001,sensor_drift,2026-06-21T07:45:00,2026-06-21T05:30:00,Sensor recalibration and replacement,Sensor assembly,3.8,True,True
+WO-00046,ANE-MEDS-0012,,2026-06-21T19:00:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00047,VNT-MEDS-0004,power_supply_fault,2026-06-21T23:00:00,2026-06-21T20:15:00,Power-supply isolation and swap,Power supply unit,6.2,True,True
+WO-00048,VNT-RADI-0008,battery_degradation,2026-06-22T05:15:00,2026-06-21T22:30:00,Battery inspection and replacement,Battery module,8.0,True,True
+WO-00049,MON-MEDS-0016,network_fault,2026-06-22T15:00:00,2026-06-22T11:00:00,Network interface reseat/replace,Network interface board,5.2,True,True
+WO-00050,MON-RADI-0006,network_fault,2026-06-23T22:15:00,2026-06-23T16:30:00,Network interface reseat/replace,Network interface board,10.0,True,True
+WO-00051,USD-ICU-0001,power_supply_fault,2026-06-24T00:00:00,2026-06-23T21:45:00,Power-supply isolation and swap,Power supply unit,5.5,True,True
+WO-00052,ANE-ED-0017,power_supply_fault,2026-06-24T07:00:00,2026-06-24T04:45:00,Power-supply isolation and swap,Power supply unit,7.8,True,True
+WO-00053,ECG-MEDS-0004,,2026-06-28T02:00:00,,Scheduled preventive maintenance,,1.5,True,True
+WO-00054,VNT-ED-0011,power_supply_fault,2026-06-28T06:30:00,2026-06-28T06:00:00,Power-supply isolation and swap,Power supply unit,5.8,True,True
+WO-00055,VNT-RADI-0016,battery_degradation,2026-06-28T21:00:00,2026-06-28T13:15:00,Battery inspection and replacement,Battery module,11.2,True,True
+WO-00056,ECG-MEDS-0015,,2026-06-30T06:30:00,,Scheduled preventive maintenance,,0.9,True,True
+WO-00057,ECG-MEDS-0006,,2026-06-30T06:45:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00058,ANE-MEDS-0018,calibration_failure,2026-06-30T17:00:00,2026-06-30T12:30:00,Full recalibration,Calibration module,7.2,True,True
+WO-00059,MON-RADI-0006,,2026-06-30T17:15:00,,Scheduled preventive maintenance,,1.2,True,True
+WO-00060,MON-OR-0002,,2026-07-03T13:45:00,,Scheduled preventive maintenance,,1.8,True,True
+WO-00061,USD-OR-0019,,2026-07-04T05:00:00,,Scheduled preventive maintenance,,1.3,True,True
+WO-00062,USD-ICU-0011,,2026-07-04T17:00:00,,Scheduled preventive maintenance,,1.8,True,True
+WO-00063,MON-RADI-0009,,2026-07-05T03:30:00,,Scheduled preventive maintenance,,2.0,True,True
+WO-00064,MON-RADI-0018,power_supply_fault,2026-07-05T14:45:00,2026-07-05T12:30:00,Power-supply isolation and swap,Power supply unit,7.2,True,True
+WO-00065,VNT-RADI-0005,,2026-07-05T20:00:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00066,USD-RADI-0007,,2026-07-05T20:15:00,,Scheduled preventive maintenance,,1.8,True,True
+WO-00067,USD-RADI-0005,,2026-07-07T04:45:00,,Scheduled preventive maintenance,,1.6,True,True
+WO-00068,USD-MEDS-0012,,2026-07-07T23:45:00,,Scheduled preventive maintenance,,1.3,True,True
+WO-00069,MON-OR-0005,,2026-07-08T19:15:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00070,ANE-RADI-0011,cooling_degradation,2026-07-09T06:45:00,2026-07-09T00:30:00,Cooling system service,Cooling fan,9.5,True,True
+WO-00071,VNT-ED-0011,,2026-07-10T05:00:00,,Scheduled preventive maintenance,,2.0,True,True
+WO-00072,ECG-RADI-0001,,2026-07-10T09:30:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00073,MON-ICU-0014,,2026-07-10T14:00:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00074,USD-MEDS-0014,battery_degradation,2026-07-10T22:45:00,2026-07-10T16:30:00,Battery inspection and replacement,Battery module,11.0,True,True
+WO-00075,ECG-MEDS-0008,cooling_degradation,2026-07-11T00:45:00,2026-07-10T18:30:00,Cooling system service,Cooling fan,11.0,True,True
+WO-00076,VNT-MEDS-0004,,2026-07-11T08:15:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00077,VNT-RADI-0010,battery_degradation,2026-07-11T22:00:00,2026-07-11T20:30:00,Battery inspection and replacement,Battery module,5.8,False,True
+WO-00078,MON-MEDS-0008,sensor_drift,2026-07-12T12:15:00,2026-07-12T05:45:00,Sensor recalibration and replacement,Sensor assembly,12.0,True,True
+WO-00079,VNT-RADI-0001,power_supply_fault,2026-07-12T10:30:00,2026-07-12T07:15:00,Power-supply isolation and swap,Power supply unit,7.0,True,True
+WO-00080,MON-RADI-0018,,2026-07-12T21:45:00,,Scheduled preventive maintenance,,1.3,True,True
+WO-00081,VNT-RADI-0013,,2026-07-15T10:45:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00082,MON-RADI-0013,,2026-07-16T14:45:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00083,VNT-RADI-0016,power_supply_fault,2026-07-17T00:00:00,2026-07-16T16:15:00,Power-supply isolation and swap,Power supply unit,10.0,True,True
+WO-00084,USD-MEDS-0014,,2026-07-16T23:30:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00085,VNT-RADI-0008,,2026-07-16T23:45:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00086,ECG-RADI-0017,,2026-07-18T05:45:00,,Scheduled preventive maintenance,,1.6,True,True
+WO-00087,ECG-OR-0010,battery_degradation,2026-07-18T17:15:00,2026-07-18T10:30:00,Battery inspection and replacement,Battery module,8.5,True,True
+WO-00088,VNT-RADI-0010,battery_degradation,2026-07-19T03:45:00,2026-07-18T23:15:00,Battery inspection and replacement,Battery module,8.2,True,True
+WO-00089,USD-ICU-0011,power_supply_fault,2026-07-19T07:15:00,2026-07-19T05:15:00,Power-supply isolation and swap,Power supply unit,7.0,True,True
+WO-00090,ANE-ED-0017,power_supply_fault,2026-07-19T11:45:00,2026-07-19T07:30:00,Power-supply isolation and swap,Power supply unit,5.8,True,True
+WO-00091,ECG-OR-0019,,2026-07-19T15:00:00,,Scheduled preventive maintenance,,1.2,True,True
+WO-00092,ECG-ED-0012,,2026-07-20T11:30:00,,Scheduled preventive maintenance,,1.5,True,True
+WO-00093,VNT-MEDS-0002,,2026-07-22T20:45:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00094,USD-MEDS-0003,,2026-07-23T02:15:00,,Scheduled preventive maintenance,,0.9,True,True
+WO-00095,USD-OR-0002,cooling_degradation,2026-07-23T21:15:00,2026-07-23T16:45:00,Cooling system service,Cooling fan,7.0,True,True
+WO-00096,ECG-RADI-0001,battery_degradation,2026-07-24T09:45:00,2026-07-24T08:30:00,Battery inspection and replacement,Battery module,7.0,True,True
+WO-00097,USD-ED-0008,,2026-07-24T13:30:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00098,MON-OR-0019,,2026-07-25T06:00:00,,Scheduled preventive maintenance,,1.5,True,True
+WO-00099,ANE-RADI-0009,,2026-07-25T10:30:00,,Scheduled preventive maintenance,,0.9,True,True
+WO-00100,USD-OR-0019,calibration_failure,2026-07-26T06:30:00,2026-07-26T00:30:00,Full recalibration,Calibration module,8.8,True,True
+WO-00101,ECG-RADI-0017,calibration_failure,2026-07-26T18:15:00,2026-07-26T11:45:00,Full recalibration,Calibration module,9.2,True,True
+WO-00102,ANE-RADI-0002,,2026-07-26T15:45:00,,Scheduled preventive maintenance,,1.0,True,True
+WO-00103,MON-RADI-0017,battery_degradation,2026-07-26T22:30:00,2026-07-26T18:45:00,Battery inspection and replacement,Battery module,7.8,True,True
+WO-00104,ANE-ED-0013,,2026-07-27T00:45:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00105,MON-ICU-0014,network_fault,2026-07-27T13:15:00,2026-07-27T07:15:00,Network interface reseat/replace,Network interface board,11.8,True,True
+WO-00106,ANE-MEDS-0007,cooling_degradation,2026-07-27T22:15:00,2026-07-27T17:45:00,Cooling system service,Cooling fan,5.5,True,True
+WO-00107,USD-RADI-0018,,2026-07-28T07:30:00,,Scheduled preventive maintenance,,1.1,True,True
+WO-00108,ECG-RADI-0002,,2026-07-28T17:15:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00109,ANE-MEDS-0020,power_supply_fault,2026-07-30T15:00:00,2026-07-30T09:15:00,Power-supply isolation and swap,Power supply unit,7.2,True,True
+WO-00110,VNT-RADI-0016,power_supply_fault,2026-07-31T10:15:00,2026-07-31T08:15:00,Power-supply isolation and swap,Power supply unit,6.0,True,True
+WO-00111,ECG-RADI-0020,sensor_drift,2026-07-31T17:00:00,2026-07-31T09:15:00,Sensor recalibration and replacement,Sensor assembly,10.2,True,True
+WO-00112,ANE-MEDS-0020,,2026-07-31T18:30:00,,Scheduled preventive maintenance,,0.5,True,True
+WO-00113,VNT-RADI-0010,power_supply_fault,2026-08-02T18:00:00,2026-08-02T15:15:00,Power-supply isolation and swap,Power supply unit,3.8,False,True
+WO-00114,VNT-ED-0012,,2026-08-02T19:30:00,,Scheduled preventive maintenance,,1.6,True,True
+WO-00115,ECG-OR-0010,,2026-08-02T20:00:00,,Scheduled preventive maintenance,,0.6,True,True
+WO-00116,MON-ICU-0004,sensor_drift,2026-08-03T09:00:00,2026-08-03T08:30:00,Sensor recalibration and replacement,Sensor assembly,3.5,False,True
+WO-00117,MON-MEDS-0008,network_fault,2026-08-03T21:30:00,2026-08-03T15:00:00,Network interface reseat/replace,Network interface board,9.0,True,True
+WO-00118,MON-OR-0002,network_fault,2026-08-05T01:00:00,2026-08-04T21:15:00,Network interface reseat/replace,Network interface board,5.2,False,True
+WO-00119,ANE-OR-0004,battery_degradation,2026-08-05T14:30:00,2026-08-05T11:30:00,Battery inspection and replacement,Battery module,8.0,True,True
+WO-00120,VNT-RADI-0010,power_supply_fault,2026-08-05T21:00:00,2026-08-05T15:45:00,Power-supply isolation and swap,Power supply unit,8.8,True,True
+WO-00121,MON-MEDS-0007,,2026-08-06T06:45:00,,Scheduled preventive maintenance,,1.9,True,True
+WO-00122,ECG-ICU-0016,calibration_failure,2026-08-07T03:30:00,2026-08-06T20:15:00,Full recalibration,Calibration module,12.0,True,True
+WO-00123,USD-MEDS-0012,network_fault,2026-08-07T11:15:00,2026-08-07T10:00:00,Network interface reseat/replace,Network interface board,2.5,True,True
+WO-00124,ANE-MEDS-0018,sensor_drift,2026-08-10T07:15:00,2026-08-10T00:00:00,Sensor recalibration and replacement,Sensor assembly,11.5,False,True
+WO-00125,MON-ICU-0004,sensor_drift,2026-08-11T02:45:00,2026-08-11T00:30:00,Sensor recalibration and replacement,Sensor assembly,5.2,True,True
+WO-00126,VNT-ED-0011,power_supply_fault,2026-08-11T21:30:00,2026-08-11T19:45:00,Power-supply isolation and swap,Power supply unit,7.5,True,True
+WO-00127,MON-OR-0015,,2026-08-11T21:45:00,,Scheduled preventive maintenance,,1.5,True,True
+WO-00128,ECG-MEDS-0004,calibration_failure,2026-08-11T23:00:00,2026-08-11T22:15:00,Full recalibration,Calibration module,5.8,True,True
+WO-00129,MON-OR-0005,sensor_drift,2026-08-12T01:15:00,2026-08-11T23:00:00,Sensor recalibration and replacement,Sensor assembly,6.0,True,True
+WO-00130,VNT-ED-0012,power_supply_fault,2026-08-13T13:15:00,2026-08-13T09:15:00,Power-supply isolation and swap,Power supply unit,5.8,True,True
+WO-00131,ANE-OR-0015,power_supply_fault,2026-08-13T19:30:00,2026-08-13T12:30:00,Power-supply isolation and swap,Power supply unit,11.0,True,True
+WO-00132,MON-OR-0002,network_fault,2026-08-14T13:15:00,2026-08-14T06:15:00,Network interface reseat/replace,Network interface board,9.0,True,True
+WO-00133,MON-RADI-0020,,2026-08-14T08:00:00,,Scheduled preventive maintenance,,1.6,True,True
+WO-00134,USD-ED-0006,power_supply_fault,2026-08-15T14:00:00,2026-08-15T11:30:00,Power-supply isolation and swap,Power supply unit,7.0,True,True
+WO-00135,ANE-OR-0015,,2026-08-15T14:15:00,,Scheduled preventive maintenance,,1.8,True,True
+WO-00136,MON-RADI-0001,battery_degradation,2026-08-15T19:15:00,2026-08-15T18:30:00,Battery inspection and replacement,Battery module,4.8,True,True
+WO-00137,ECG-RADI-0020,,2026-08-15T19:45:00,,Scheduled preventive maintenance,,0.8,True,True
+WO-00138,ECG-OR-0010,calibration_failure,2026-08-16T23:00:00,2026-08-16T15:30:00,Full recalibration,Calibration module,10.2,False,True
+WO-00139,USD-MEDS-0013,cooling_degradation,2026-08-17T17:15:00,2026-08-17T09:45:00,Cooling system service,Cooling fan,10.2,True,True
+WO-00140,VNT-RADI-0008,calibration_failure,2026-08-18T05:00:00,2026-08-17T23:00:00,Full recalibration,Calibration module,8.8,True,True
+WO-00141,MON-RADI-0018,sensor_drift,2026-08-18T13:30:00,2026-08-18T09:00:00,Sensor recalibration and replacement,Sensor assembly,5.5,True,True
+WO-00142,ANE-ICU-0003,sensor_drift,2026-08-19T20:45:00,2026-08-19T19:45:00,Sensor recalibration and replacement,Sensor assembly,3.2,True,True
+WO-00143,USD-ED-0009,power_supply_fault,2026-08-20T08:30:00,2026-08-20T06:45:00,Power-supply isolation and swap,Power supply unit,7.0,False,True
+WO-00144,ECG-ICU-0018,,2026-08-21T06:00:00,,Scheduled preventive maintenance,,2.0,True,True
+WO-00145,ANE-MEDS-0018,sensor_drift,2026-08-21T16:15:00,2026-08-21T11:30:00,Sensor recalibration and replacement,Sensor assembly,8.8,True,True
+WO-00146,ECG-OR-0019,battery_degradation,2026-08-21T21:00:00,2026-08-21T13:15:00,Battery inspection and replacement,Battery module,9.5,False,True
+WO-00147,ECG-ICU-0009,,2026-08-23T01:45:00,,Scheduled preventive maintenance,,0.7,True,True
+WO-00148,ECG-OR-0010,calibration_failure,2026-08-23T12:45:00,2026-08-23T08:30:00,Full recalibration,Calibration module,7.5,True,True
+WO-00149,VNT-MEDS-0007,cooling_degradation,2026-08-23T19:00:00,2026-08-23T13:45:00,Cooling system service,Cooling fan,8.8,True,True
+WO-00150,USD-ED-0009,power_supply_fault,2026-08-23T21:00:00,2026-08-23T16:30:00,Power-supply isolation and swap,Power supply unit,5.5,True,True
+WO-00151,USD-ICU-0001,cooling_degradation,2026-08-23T22:00:00,2026-08-23T21:15:00,Cooling system service,Cooling fan,5.8,True,True
+WO-00152,ANE-RADI-0011,,2026-08-24T02:00:00,,Scheduled preventive maintenance,,1.7,True,True
+WO-00153,ECG-ICU-0013,power_supply_fault,2026-08-25T05:00:00,2026-08-25T02:45:00,Power-supply isolation and swap,Power supply unit,7.5,False,True
+WO-00154,USD-OR-0002,calibration_failure,2026-08-25T07:30:00,2026-08-25T03:00:00,Full recalibration,Calibration module,8.0,True,True
+WO-00155,VNT-RADI-0001,network_fault,2026-08-25T20:30:00,2026-08-25T13:30:00,Network interface reseat/replace,Network interface board,11.0,True,True
+WO-00156,VNT-RADI-0017,,2026-08-25T16:15:00,,Scheduled preventive maintenance,,1.0,True,True
+WO-00157,MON-MEDS-0008,,2026-08-25T16:45:00,,Scheduled preventive maintenance,,1.7,True,True
+WO-00158,ANE-ED-0017,power_supply_fault,2026-08-26T06:15:00,2026-08-26T01:15:00,Power-supply isolation and swap,Power supply unit,6.5,True,True
+WO-00159,MON-RADI-0017,sensor_drift,2026-08-26T20:00:00,2026-08-26T14:30:00,Sensor recalibration and replacement,Sensor assembly,8.5,True,True
+WO-00160,MON-MEDS-0016,sensor_drift,2026-08-27T00:45:00,2026-08-26T20:00:00,Sensor recalibration and replacement,Sensor assembly,7.8,True,True
+WO-00161,ECG-OR-0019,battery_degradation,2026-08-27T17:45:00,2026-08-27T11:00:00,Battery inspection and replacement,Battery module,10.5,True,True
+WO-00162,VNT-ICU-0019,network_fault,2026-08-28T09:45:00,2026-08-28T03:15:00,Network interface reseat/replace,Network interface board,8.0,False,True
+WO-00163,VNT-ICU-0003,,2026-08-28T20:00:00,,Scheduled preventive maintenance,,0.5,True,True
+WO-00164,ECG-ICU-0013,power_supply_fault,2026-08-29T03:45:00,2026-08-28T21:00:00,Power-supply isolation and swap,Power supply unit,10.5,True,True

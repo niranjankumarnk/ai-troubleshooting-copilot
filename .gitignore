@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Service manuals and everything derived from them (copyrighted; not redistributed)
+/manuals/
+/output/
+
+# Datasets and generated data
+/data/
+sentinel/simulator/out_v2/telemetry.parquet
+sentinel/simulator/out_v2/live_telemetry.jsonl
+sentinel/simulator/out/live_alarms.csv
+sentinel/data/audit_log.jsonl
+
+.DS_Store

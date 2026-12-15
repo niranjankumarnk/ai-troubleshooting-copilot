@@ -1,0 +1,263 @@
+{
+  "Bear1000": {
+    "total": 71,
+    "problems": [
+      [
+        "Failure to Cycle",
+        30
+      ],
+      [
+        "Replace",
+        9
+      ],
+      [
+        "Alarm, audible",
+        6
+      ],
+      [
+        "Device Alarm System",
+        6
+      ],
+      [
+        "Other (for use when an appropriate device code cannot be identified)",
+        4
+      ],
+      [
+        "Device Inoperable",
+        3
+      ],
+      [
+        "Output, high",
+        3
+      ],
+      [
+        "Disconnection",
+        3
+      ]
+    ],
+    "event_types": {
+      "Other": 1,
+      "Injury": 20,
+      "Malfunction": 39,
+      "Unknown": 7,
+      "Death": 4
+    }
+  },
+  "Dash": {
+    "total": 175,
+    "problems": [
+      [
+        "Device Alarm System",
+        47
+      ],
+      [
+        "No Audible Alarm",
+        18
+      ],
+      [
+        "Fire",
+        13
+      ],
+      [
+        "Appropriate Device Problem Term/Code Not Available",
+        12
+      ],
+      [
+        "Device Operates Differently Than Expected",
+        11
+      ],
+      [
+        "Blank screen",
+        10
+      ],
+      [
+        "Defective Alarm",
+        10
+      ],
+      [
+        "Device Issue",
+        10
+      ]
+    ],
+    "event_types": {
+      "Malfunction": 129,
+      "Death": 20,
+      "Other": 6,
+      "Unknown": 4,
+      "Injury": 16
+    }
+  },
+  "IntelliVue": {
+    "total": 3000,
+    "problems": [
+      [
+        "No Audible Alarm",
+        1572
+      ],
+      [
+        "No Audible Prompt/Feedback",
+        1172
+      ],
+      [
+        "Device Alarm System",
+        449
+      ],
+      [
+        "Defective Alarm",
+        361
+      ],
+      [
+        "Device Displays Incorrect Message",
+        163
+      ],
+      [
+        "Incorrect Measurement",
+        82
+      ],
+      [
+        "Therapeutic or Diagnostic Output Failure",
+        78
+      ],
+      [
+        "Unable to Obtain Readings",
+        62
+      ]
+    ],
+    "event_types": {
+      "Malfunction": 2540,
+      "Death": 223,
+      "Injury": 218,
+      "Unknown": 7,
+      "Other": 12
+    }
+  },
+  "Logiq": {
+    "total": 53,
+    "problems": [
+      [
+        "Fire",
+        12
+      ],
+      [
+        "Flare or Flash",
+        8
+      ],
+      [
+        "Temperature Problem",
+        5
+      ],
+      [
+        "Improper or Incorrect Procedure or Method",
+        4
+      ],
+      [
+        "Smoking",
+        4
+      ],
+      [
+        "Overheating of Device",
+        4
+      ],
+      [
+        "Device Operates Differently Than Expected",
+        3
+      ],
+      [
+        "Poor Quality Image",
+        2
+      ]
+    ],
+    "event_types": {
+      "Malfunction": 41,
+      "Injury": 10,
+      "Unknown": 1,
+      "Death": 1
+    }
+  },
+  "MAC1200": {
+    "total": 7,
+    "problems": [
+      [
+        "Smoking",
+        2
+      ],
+      [
+        "Use of Device Problem",
+        2
+      ],
+      [
+        "Misconnection",
+        1
+      ],
+      [
+        "Device Difficult to Setup or Prepare",
+        1
+      ],
+      [
+        "Improper or Incorrect Procedure or Method",
+        1
+      ],
+      [
+        "Failure of Device to Self-Test",
+        1
+      ],
+      [
+        "Fire",
+        1
+      ],
+      [
+        "Disconnection",
+        1
+      ]
+    ],
+    "event_types": {
+      "Malfunction": 4,
+      "Other": 2,
+      "Injury": 1
+    }
+  },
+  "Ohmeda": {
+    "total": 356,
+    "problems": [
+      [
+        "Replace",
+        32
+      ],
+      [
+        "Device Alarm System",
+        28
+      ],
+      [
+        "Use of Device Problem",
+        20
+      ],
+      [
+        "Design/structure problem",
+        14
+      ],
+      [
+        "Device Issue",
+        14
+      ],
+      [
+        "Overheating of Device",
+        13
+      ],
+      [
+        "No Audible Alarm",
+        12
+      ],
+      [
+        "Air Leak",
+        12
+      ]
+    ],
+    "event_types": {
+      "Malfunction": 168,
+      "Injury": 115,
+      "Other": 48,
+      "Death": 17,
+      "Unknown": 8
+    }
+  }
+}

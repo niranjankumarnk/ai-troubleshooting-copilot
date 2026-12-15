@@ -1,0 +1,2468 @@
+[
+ {
+  "device_id": "MON-RADI-0001",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 9.0235311092,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 187,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 409",
+  "maintenance_history": [
+   {
+    "date": "2026-08-15",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "4.8"
+   },
+   {
+    "date": "2026-06-07",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "10.8"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-RADI-0001",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 3.3515797067,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 163,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 140",
+  "maintenance_history": [
+   {
+    "date": "2026-08-25",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "11.0"
+   },
+   {
+    "date": "2026-07-12",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-RADI-0001",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Radiology",
+  "age_years": 8.3016699746,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 150,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 425",
+  "maintenance_history": [
+   {
+    "date": "2026-07-24",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "7.0"
+   },
+   {
+    "date": "2026-07-10",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   },
+   {
+    "date": "2026-06-21",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "3.8"
+   }
+  ],
+  "last_pm_date": "2026-07-10"
+ },
+ {
+  "device_id": "USD-ICU-0001",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ICU",
+  "age_years": 3.3788080548,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 178,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 318",
+  "maintenance_history": [
+   {
+    "date": "2026-08-23",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "5.8"
+   },
+   {
+    "date": "2026-06-24",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.5"
+   },
+   {
+    "date": "2026-06-16",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   }
+  ],
+  "last_pm_date": "2026-06-16"
+ },
+ {
+  "device_id": "ANE-MEDS-0001",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 4.7282249059,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 165,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 233",
+  "maintenance_history": [
+   {
+    "date": "2026-06-20",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.4"
+   }
+  ],
+  "last_pm_date": "2026-06-20"
+ },
+ {
+  "device_id": "MON-OR-0002",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "OR",
+  "age_years": 9.9572526926,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 183,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 402",
+  "maintenance_history": [
+   {
+    "date": "2026-08-14",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "9.0"
+   },
+   {
+    "date": "2026-08-05",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "5.2"
+   },
+   {
+    "date": "2026-07-03",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.8"
+   },
+   {
+    "date": "2026-06-21",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "5.5"
+   }
+  ],
+  "last_pm_date": "2026-07-03"
+ },
+ {
+  "device_id": "VNT-MEDS-0002",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Med-Surg",
+  "age_years": 9.895121403,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 187,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 411",
+  "maintenance_history": [
+   {
+    "date": "2026-07-22",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   }
+  ],
+  "last_pm_date": "2026-07-22"
+ },
+ {
+  "device_id": "ECG-RADI-0002",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Radiology",
+  "age_years": 6.3191262406,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 159,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 237",
+  "maintenance_history": [
+   {
+    "date": "2026-07-28",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   }
+  ],
+  "last_pm_date": "2026-07-28"
+ },
+ {
+  "device_id": "USD-OR-0002",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "OR",
+  "age_years": 5.3914437926,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 152,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 408",
+  "maintenance_history": [
+   {
+    "date": "2026-08-25",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "8.0"
+   },
+   {
+    "date": "2026-07-23",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "7.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-RADI-0002",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Radiology",
+  "age_years": 6.4776494177,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 205,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 109",
+  "maintenance_history": [
+   {
+    "date": "2026-07-26",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.0"
+   }
+  ],
+  "last_pm_date": "2026-07-26"
+ },
+ {
+  "device_id": "MON-ED-0003",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "ED",
+  "age_years": 2.8513917593,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 179,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 510",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-ICU-0003",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ICU",
+  "age_years": 7.0743051484,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 161,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 222",
+  "maintenance_history": [
+   {
+    "date": "2026-08-28",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.5"
+   }
+  ],
+  "last_pm_date": "2026-08-28"
+ },
+ {
+  "device_id": "ECG-MEDS-0003",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Med-Surg",
+  "age_years": 0.5354752995,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 172,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 111",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-MEDS-0003",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Med-Surg",
+  "age_years": 3.0421933934,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 159,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 237",
+  "maintenance_history": [
+   {
+    "date": "2026-07-23",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.9"
+   }
+  ],
+  "last_pm_date": "2026-07-23"
+ },
+ {
+  "device_id": "ANE-ICU-0003",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "ICU",
+  "age_years": 8.5479273405,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 180,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 229",
+  "maintenance_history": [
+   {
+    "date": "2026-08-19",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "3.2"
+   },
+   {
+    "date": "2026-06-06",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "2.0"
+   }
+  ],
+  "last_pm_date": "2026-06-06"
+ },
+ {
+  "device_id": "MON-ICU-0004",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "ICU",
+  "age_years": 1.3692082481,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 194,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 118",
+  "maintenance_history": [
+   {
+    "date": "2026-08-11",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "5.2"
+   },
+   {
+    "date": "2026-08-03",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "3.5"
+   },
+   {
+    "date": "2026-05-31",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-MEDS-0004",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Med-Surg",
+  "age_years": 8.7777240786,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 180,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 301",
+  "maintenance_history": [
+   {
+    "date": "2026-07-11",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   },
+   {
+    "date": "2026-06-21",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "6.2"
+   }
+  ],
+  "last_pm_date": "2026-07-11"
+ },
+ {
+  "device_id": "ECG-MEDS-0004",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Med-Surg",
+  "age_years": 1.0628906023,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 185,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 311",
+  "maintenance_history": [
+   {
+    "date": "2026-08-11",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "5.8"
+   },
+   {
+    "date": "2026-06-28",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.5"
+   }
+  ],
+  "last_pm_date": "2026-06-28"
+ },
+ {
+  "device_id": "USD-OR-0004",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "OR",
+  "age_years": 1.9268974262,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 169,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 522",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-OR-0004",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "OR",
+  "age_years": 9.7981049019,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 172,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 339",
+  "maintenance_history": [
+   {
+    "date": "2026-08-05",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "8.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-OR-0005",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "OR",
+  "age_years": 6.5609675175,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 186,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 426",
+  "maintenance_history": [
+   {
+    "date": "2026-08-12",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "6.0"
+   },
+   {
+    "date": "2026-07-08",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   },
+   {
+    "date": "2026-06-14",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "8.5"
+   }
+  ],
+  "last_pm_date": "2026-07-08"
+ },
+ {
+  "device_id": "VNT-RADI-0005",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 4.6829779383,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 159,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 320",
+  "maintenance_history": [
+   {
+    "date": "2026-07-05",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   }
+  ],
+  "last_pm_date": "2026-07-05"
+ },
+ {
+  "device_id": "ECG-ICU-0005",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 1.4186888924,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 174,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 223",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-RADI-0005",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Radiology",
+  "age_years": 6.8817690448,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 162,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 536",
+  "maintenance_history": [
+   {
+    "date": "2026-07-07",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.6"
+   }
+  ],
+  "last_pm_date": "2026-07-07"
+ },
+ {
+  "device_id": "ANE-OR-0005",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "OR",
+  "age_years": 6.7910400142,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 202,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 418",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-RADI-0006",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 9.4770076259,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 200,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 406",
+  "maintenance_history": [
+   {
+    "date": "2026-06-30",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.2"
+   },
+   {
+    "date": "2026-06-23",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "10.0"
+   },
+   {
+    "date": "2026-06-14",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "5.5"
+   }
+  ],
+  "last_pm_date": "2026-06-30"
+ },
+ {
+  "device_id": "VNT-RADI-0006",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 1.8818695607,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 184,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 417",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-MEDS-0006",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Med-Surg",
+  "age_years": 5.7471016328,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 205,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 240",
+  "maintenance_history": [
+   {
+    "date": "2026-06-30",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   }
+  ],
+  "last_pm_date": "2026-06-30"
+ },
+ {
+  "device_id": "USD-ED-0006",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ED",
+  "age_years": 6.5949311996,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 203,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 219",
+  "maintenance_history": [
+   {
+    "date": "2026-08-15",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-ICU-0006",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "ICU",
+  "age_years": 4.4040751805,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 172,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 418",
+  "maintenance_history": [
+   {
+    "date": "2026-06-09",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   }
+  ],
+  "last_pm_date": "2026-06-09"
+ },
+ {
+  "device_id": "MON-MEDS-0007",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Med-Surg",
+  "age_years": 8.824078677,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 152,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 107",
+  "maintenance_history": [
+   {
+    "date": "2026-08-06",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   }
+  ],
+  "last_pm_date": "2026-08-06"
+ },
+ {
+  "device_id": "VNT-MEDS-0007",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Med-Surg",
+  "age_years": 3.5605514429,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 182,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 428",
+  "maintenance_history": [
+   {
+    "date": "2026-08-23",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "8.8"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-ICU-0007",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 4.0357600894,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 151,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 431",
+  "maintenance_history": [
+   {
+    "date": "2026-06-10",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   }
+  ],
+  "last_pm_date": "2026-06-10"
+ },
+ {
+  "device_id": "USD-RADI-0007",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Radiology",
+  "age_years": 9.6879082363,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 157,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 232",
+  "maintenance_history": [
+   {
+    "date": "2026-07-05",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.8"
+   },
+   {
+    "date": "2026-06-11",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "10.8"
+   },
+   {
+    "date": "2026-06-05",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "4.2"
+   }
+  ],
+  "last_pm_date": "2026-07-05"
+ },
+ {
+  "device_id": "ANE-MEDS-0007",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 5.4755310251,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 175,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 207",
+  "maintenance_history": [
+   {
+    "date": "2026-07-27",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "5.5"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-MEDS-0008",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Med-Surg",
+  "age_years": 6.1077643318,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 170,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 529",
+  "maintenance_history": [
+   {
+    "date": "2026-08-25",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.7"
+   },
+   {
+    "date": "2026-08-03",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "9.0"
+   },
+   {
+    "date": "2026-07-12",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "12.0"
+   }
+  ],
+  "last_pm_date": "2026-08-25"
+ },
+ {
+  "device_id": "VNT-RADI-0008",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 5.4314356217,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 171,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 435",
+  "maintenance_history": [
+   {
+    "date": "2026-08-18",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "8.8"
+   },
+   {
+    "date": "2026-07-16",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   },
+   {
+    "date": "2026-06-22",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "8.0"
+   },
+   {
+    "date": "2026-06-16",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "9.5"
+   }
+  ],
+  "last_pm_date": "2026-07-16"
+ },
+ {
+  "device_id": "ECG-MEDS-0008",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Med-Surg",
+  "age_years": 1.9350916417,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 204,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 415",
+  "maintenance_history": [
+   {
+    "date": "2026-07-11",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "11.0"
+   },
+   {
+    "date": "2026-06-18",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-ED-0008",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ED",
+  "age_years": 7.6532862842,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 150,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 224",
+  "maintenance_history": [
+   {
+    "date": "2026-07-24",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   },
+   {
+    "date": "2026-06-16",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "6.5"
+   },
+   {
+    "date": "2026-06-01",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "5.2"
+   }
+  ],
+  "last_pm_date": "2026-07-24"
+ },
+ {
+  "device_id": "ANE-MEDS-0008",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 4.4795846837,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 158,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 234",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-RADI-0009",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 6.4703885047,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 150,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 406",
+  "maintenance_history": [
+   {
+    "date": "2026-07-05",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "2.0"
+   }
+  ],
+  "last_pm_date": "2026-07-05"
+ },
+ {
+  "device_id": "VNT-RADI-0009",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 7.3955694952,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 180,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 304",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-ICU-0009",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 3.9497060302,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 161,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 514",
+  "maintenance_history": [
+   {
+    "date": "2026-08-23",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.7"
+   }
+  ],
+  "last_pm_date": "2026-08-23"
+ },
+ {
+  "device_id": "USD-ED-0009",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ED",
+  "age_years": 9.5071785834,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 170,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 128",
+  "maintenance_history": [
+   {
+    "date": "2026-08-23",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.5"
+   },
+   {
+    "date": "2026-08-20",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-RADI-0009",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Radiology",
+  "age_years": 3.0794838882,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 170,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 102",
+  "maintenance_history": [
+   {
+    "date": "2026-07-25",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.9"
+   }
+  ],
+  "last_pm_date": "2026-07-25"
+ },
+ {
+  "device_id": "MON-ED-0010",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "ED",
+  "age_years": 9.8137501334,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 176,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 528",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-RADI-0010",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 9.0171349753,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 181,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 537",
+  "maintenance_history": [
+   {
+    "date": "2026-08-05",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "8.8"
+   },
+   {
+    "date": "2026-08-02",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "3.8"
+   },
+   {
+    "date": "2026-07-19",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "8.2"
+   },
+   {
+    "date": "2026-07-11",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "5.8"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-OR-0010",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "OR",
+  "age_years": 4.5531702864,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 184,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 217",
+  "maintenance_history": [
+   {
+    "date": "2026-08-23",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "7.5"
+   },
+   {
+    "date": "2026-08-16",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "10.2"
+   },
+   {
+    "date": "2026-08-02",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   },
+   {
+    "date": "2026-07-18",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "8.5"
+   }
+  ],
+  "last_pm_date": "2026-08-02"
+ },
+ {
+  "device_id": "USD-ED-0010",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ED",
+  "age_years": 9.2662159736,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 174,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 432",
+  "maintenance_history": [
+   {
+    "date": "2026-06-08",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   }
+  ],
+  "last_pm_date": "2026-06-08"
+ },
+ {
+  "device_id": "ANE-ED-0010",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "ED",
+  "age_years": 5.4353907888,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 175,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 228",
+  "maintenance_history": [
+   {
+    "date": "2026-05-20",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "6.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-MEDS-0011",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Med-Surg",
+  "age_years": 8.157371899,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 165,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 316",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-ED-0011",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ED",
+  "age_years": 6.481410737,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 193,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 228",
+  "maintenance_history": [
+   {
+    "date": "2026-08-11",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.5"
+   },
+   {
+    "date": "2026-07-10",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "2.0"
+   },
+   {
+    "date": "2026-06-28",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.8"
+   }
+  ],
+  "last_pm_date": "2026-07-10"
+ },
+ {
+  "device_id": "ECG-ED-0011",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ED",
+  "age_years": 4.283617817,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 169,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 501",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-ICU-0011",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ICU",
+  "age_years": 2.5226278523,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 153,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 525",
+  "maintenance_history": [
+   {
+    "date": "2026-07-19",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.0"
+   },
+   {
+    "date": "2026-07-04",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.8"
+   }
+  ],
+  "last_pm_date": "2026-07-04"
+ },
+ {
+  "device_id": "ANE-RADI-0011",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Radiology",
+  "age_years": 1.5678545442,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 200,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 132",
+  "maintenance_history": [
+   {
+    "date": "2026-08-24",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.7"
+   },
+   {
+    "date": "2026-07-09",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "9.5"
+   },
+   {
+    "date": "2026-06-11",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "6.2"
+   }
+  ],
+  "last_pm_date": "2026-08-24"
+ },
+ {
+  "device_id": "MON-RADI-0012",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 6.1495062696,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 178,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 515",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-ED-0012",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ED",
+  "age_years": 9.632833025,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 168,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 424",
+  "maintenance_history": [
+   {
+    "date": "2026-08-13",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.8"
+   },
+   {
+    "date": "2026-08-02",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.6"
+   },
+   {
+    "date": "2026-05-19",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "9.0"
+   }
+  ],
+  "last_pm_date": "2026-08-02"
+ },
+ {
+  "device_id": "ECG-ED-0012",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ED",
+  "age_years": 6.534648747,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 187,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 308",
+  "maintenance_history": [
+   {
+    "date": "2026-07-20",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.5"
+   }
+  ],
+  "last_pm_date": "2026-07-20"
+ },
+ {
+  "device_id": "USD-MEDS-0012",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Med-Surg",
+  "age_years": 4.4094098232,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 153,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 535",
+  "maintenance_history": [
+   {
+    "date": "2026-08-07",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "2.5"
+   },
+   {
+    "date": "2026-07-07",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.3"
+   }
+  ],
+  "last_pm_date": "2026-07-07"
+ },
+ {
+  "device_id": "ANE-MEDS-0012",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 7.4348978655,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 198,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 202",
+  "maintenance_history": [
+   {
+    "date": "2026-06-21",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   }
+  ],
+  "last_pm_date": "2026-06-21"
+ },
+ {
+  "device_id": "MON-RADI-0013",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 8.119347491,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 204,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 112",
+  "maintenance_history": [
+   {
+    "date": "2026-07-16",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   },
+   {
+    "date": "2026-06-03",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "2026-07-16"
+ },
+ {
+  "device_id": "VNT-RADI-0013",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 9.1985366335,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 181,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 133",
+  "maintenance_history": [
+   {
+    "date": "2026-07-15",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   }
+  ],
+  "last_pm_date": "2026-07-15"
+ },
+ {
+  "device_id": "ECG-ICU-0013",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 0.6920479469,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 151,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 409",
+  "maintenance_history": [
+   {
+    "date": "2026-08-29",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "10.5"
+   },
+   {
+    "date": "2026-08-25",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.5"
+   },
+   {
+    "date": "2026-06-21",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   }
+  ],
+  "last_pm_date": "2026-06-21"
+ },
+ {
+  "device_id": "USD-MEDS-0013",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Med-Surg",
+  "age_years": 2.2812816764,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 164,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 215",
+  "maintenance_history": [
+   {
+    "date": "2026-08-17",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "10.2"
+   },
+   {
+    "date": "2026-06-11",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   }
+  ],
+  "last_pm_date": "2026-06-11"
+ },
+ {
+  "device_id": "ANE-ED-0013",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "ED",
+  "age_years": 6.1086847444,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 152,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 324",
+  "maintenance_history": [
+   {
+    "date": "2026-07-27",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   }
+  ],
+  "last_pm_date": "2026-07-27"
+ },
+ {
+  "device_id": "MON-ICU-0014",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "ICU",
+  "age_years": 0.7002158672,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 190,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 221",
+  "maintenance_history": [
+   {
+    "date": "2026-07-27",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "11.8"
+   },
+   {
+    "date": "2026-07-10",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   }
+  ],
+  "last_pm_date": "2026-07-10"
+ },
+ {
+  "device_id": "VNT-OR-0014",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "OR",
+  "age_years": 5.6147656088,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 206,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 114",
+  "maintenance_history": [
+   {
+    "date": "2026-05-17",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "12.0"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-OR-0014",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "OR",
+  "age_years": 6.3021324633,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 189,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 430",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-MEDS-0014",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Med-Surg",
+  "age_years": 0.8770209754,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 184,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 502",
+  "maintenance_history": [
+   {
+    "date": "2026-07-16",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.9"
+   },
+   {
+    "date": "2026-07-10",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "11.0"
+   }
+  ],
+  "last_pm_date": "2026-07-16"
+ },
+ {
+  "device_id": "ANE-OR-0014",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "OR",
+  "age_years": 8.6130861777,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 207,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 318",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-OR-0015",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "OR",
+  "age_years": 3.5210303797,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 170,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 223",
+  "maintenance_history": [
+   {
+    "date": "2026-08-11",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.5"
+   }
+  ],
+  "last_pm_date": "2026-08-11"
+ },
+ {
+  "device_id": "VNT-ED-0015",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ED",
+  "age_years": 8.075852666,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 187,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 112",
+  "maintenance_history": [
+   {
+    "date": "2026-06-18",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.6"
+   }
+  ],
+  "last_pm_date": "2026-06-18"
+ },
+ {
+  "device_id": "ECG-MEDS-0015",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Med-Surg",
+  "age_years": 8.072705672,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 201,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 509",
+  "maintenance_history": [
+   {
+    "date": "2026-06-30",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.9"
+   }
+  ],
+  "last_pm_date": "2026-06-30"
+ },
+ {
+  "device_id": "USD-RADI-0015",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Radiology",
+  "age_years": 8.8848968391,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": true,
+  "pm_interval_days": 196,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 205",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-OR-0015",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "OR",
+  "age_years": 6.5681246772,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 184,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 205",
+  "maintenance_history": [
+   {
+    "date": "2026-08-15",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.8"
+   },
+   {
+    "date": "2026-08-13",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "11.0"
+   }
+  ],
+  "last_pm_date": "2026-08-15"
+ },
+ {
+  "device_id": "MON-MEDS-0016",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Med-Surg",
+  "age_years": 6.7813188796,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 155,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 524",
+  "maintenance_history": [
+   {
+    "date": "2026-08-27",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "7.8"
+   },
+   {
+    "date": "2026-06-22",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "5.2"
+   },
+   {
+    "date": "2026-06-13",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "8.8"
+   },
+   {
+    "date": "2026-06-04",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "11.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "VNT-RADI-0016",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 8.1333706417,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 199,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 102",
+  "maintenance_history": [
+   {
+    "date": "2026-07-31",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "6.0"
+   },
+   {
+    "date": "2026-07-17",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "10.0"
+   },
+   {
+    "date": "2026-06-28",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "11.2"
+   },
+   {
+    "date": "2026-06-20",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.2"
+   }
+  ],
+  "last_pm_date": "2026-06-20"
+ },
+ {
+  "device_id": "ECG-ICU-0016",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 8.7390971819,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 193,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 412",
+  "maintenance_history": [
+   {
+    "date": "2026-08-07",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "12.0"
+   },
+   {
+    "date": "2026-05-16",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "3.8"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "USD-ICU-0016",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ICU",
+  "age_years": 0.7536723258,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 159,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 327",
+  "maintenance_history": [
+   {
+    "date": "2026-05-18",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "11.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-MEDS-0016",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 5.8552423805,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 162,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 236",
+  "maintenance_history": [
+   {
+    "date": "2026-06-04",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "11.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-RADI-0017",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 2.9013582287,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 172,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 213",
+  "maintenance_history": [
+   {
+    "date": "2026-08-26",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "8.5"
+   },
+   {
+    "date": "2026-07-26",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "7.8"
+   },
+   {
+    "date": "2026-06-05",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   },
+   {
+    "date": "2026-05-31",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "4.8"
+   }
+  ],
+  "last_pm_date": "2026-06-05"
+ },
+ {
+  "device_id": "VNT-RADI-0017",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Radiology",
+  "age_years": 1.4604401946,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 189,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 537",
+  "maintenance_history": [
+   {
+    "date": "2026-08-25",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.0"
+   }
+  ],
+  "last_pm_date": "2026-08-25"
+ },
+ {
+  "device_id": "ECG-RADI-0017",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Radiology",
+  "age_years": 6.7932391053,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 158,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 426",
+  "maintenance_history": [
+   {
+    "date": "2026-07-26",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "9.2"
+   },
+   {
+    "date": "2026-07-18",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.6"
+   },
+   {
+    "date": "2026-06-09",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "8.0"
+   }
+  ],
+  "last_pm_date": "2026-07-18"
+ },
+ {
+  "device_id": "USD-OR-0017",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "OR",
+  "age_years": 4.0313775514,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 172,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 231",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-ED-0017",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "ED",
+  "age_years": 2.8503911204,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 162,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 108",
+  "maintenance_history": [
+   {
+    "date": "2026-08-26",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "6.5"
+   },
+   {
+    "date": "2026-07-19",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.8"
+   },
+   {
+    "date": "2026-06-24",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.8"
+   },
+   {
+    "date": "2026-06-19",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "5.0"
+   },
+   {
+    "date": "2026-06-11",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.3"
+   },
+   {
+    "date": "2026-05-22",
+    "action": "Cooling system service",
+    "component": "Cooling fan",
+    "downtime_h": "6.0"
+   }
+  ],
+  "last_pm_date": "2026-06-11"
+ },
+ {
+  "device_id": "MON-RADI-0018",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 1.2745488729,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 177,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 217",
+  "maintenance_history": [
+   {
+    "date": "2026-08-18",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "5.5"
+   },
+   {
+    "date": "2026-07-12",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.3"
+   },
+   {
+    "date": "2026-07-05",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "2026-07-12"
+ },
+ {
+  "device_id": "VNT-MEDS-0018",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "Med-Surg",
+  "age_years": 3.3470917925,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 184,
+  "location": "Bldg A \u00b7 Floor 5 \u00b7 Rm 526",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-ICU-0018",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "ICU",
+  "age_years": 1.7452503888,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 195,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 120",
+  "maintenance_history": [
+   {
+    "date": "2026-08-21",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "2.0"
+   }
+  ],
+  "last_pm_date": "2026-08-21"
+ },
+ {
+  "device_id": "USD-RADI-0018",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "Radiology",
+  "age_years": 1.2719919556,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 157,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 440",
+  "maintenance_history": [
+   {
+    "date": "2026-07-28",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.1"
+   },
+   {
+    "date": "2026-05-29",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "8.5"
+   }
+  ],
+  "last_pm_date": "2026-07-28"
+ },
+ {
+  "device_id": "ANE-MEDS-0018",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 3.4109005025,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 166,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 412",
+  "maintenance_history": [
+   {
+    "date": "2026-08-21",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "8.8"
+   },
+   {
+    "date": "2026-08-10",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "11.5"
+   },
+   {
+    "date": "2026-06-30",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "MON-OR-0019",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "OR",
+  "age_years": 2.2778621721,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 187,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 309",
+  "maintenance_history": [
+   {
+    "date": "2026-07-25",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.5"
+   },
+   {
+    "date": "2026-06-14",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "2026-07-25"
+ },
+ {
+  "device_id": "VNT-ICU-0019",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ICU",
+  "age_years": 4.0660531617,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 203,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 132",
+  "maintenance_history": [
+   {
+    "date": "2026-08-28",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "8.0"
+   },
+   {
+    "date": "2026-06-17",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.7"
+   }
+  ],
+  "last_pm_date": "2026-06-17"
+ },
+ {
+  "device_id": "ECG-OR-0019",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "OR",
+  "age_years": 7.409585379,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 155,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 122",
+  "maintenance_history": [
+   {
+    "date": "2026-08-27",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "10.5"
+   },
+   {
+    "date": "2026-08-21",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "9.5"
+   },
+   {
+    "date": "2026-07-19",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.2"
+   }
+  ],
+  "last_pm_date": "2026-07-19"
+ },
+ {
+  "device_id": "USD-OR-0019",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "OR",
+  "age_years": 6.9049094091,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 199,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 436",
+  "maintenance_history": [
+   {
+    "date": "2026-07-26",
+    "action": "Full recalibration",
+    "component": "Calibration module",
+    "downtime_h": "8.8"
+   },
+   {
+    "date": "2026-07-04",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.3"
+   }
+  ],
+  "last_pm_date": "2026-07-04"
+ },
+ {
+  "device_id": "ANE-MEDS-0019",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 5.4283742236,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 153,
+  "location": "Bldg A \u00b7 Floor 4 \u00b7 Rm 411",
+  "maintenance_history": [
+   {
+    "date": "2026-06-10",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.6"
+   }
+  ],
+  "last_pm_date": "2026-06-10"
+ },
+ {
+  "device_id": "MON-RADI-0020",
+  "device_type": "Patient Monitor",
+  "manual_family": "IntelliVue",
+  "department": "Radiology",
+  "age_years": 3.0292536528,
+  "base_alarm_rate": 0.55,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 161,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 210",
+  "maintenance_history": [
+   {
+    "date": "2026-08-14",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "1.6"
+   },
+   {
+    "date": "2026-05-16",
+    "action": "Battery inspection and replacement",
+    "component": "Battery module",
+    "downtime_h": "5.5"
+   }
+  ],
+  "last_pm_date": "2026-08-14"
+ },
+ {
+  "device_id": "VNT-ED-0020",
+  "device_type": "Ventilator",
+  "manual_family": "Bear1000",
+  "department": "ED",
+  "age_years": 9.0175739422,
+  "base_alarm_rate": 0.8,
+  "battery_powered": true,
+  "never_fail": true,
+  "pm_interval_days": 194,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 328",
+  "maintenance_history": [],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ECG-RADI-0020",
+  "device_type": "ECG",
+  "manual_family": "MAC1200",
+  "department": "Radiology",
+  "age_years": 8.0956012282,
+  "base_alarm_rate": 0.25,
+  "battery_powered": true,
+  "never_fail": false,
+  "pm_interval_days": 161,
+  "location": "Bldg A \u00b7 Floor 2 \u00b7 Rm 215",
+  "maintenance_history": [
+   {
+    "date": "2026-08-15",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.8"
+   },
+   {
+    "date": "2026-07-31",
+    "action": "Sensor recalibration and replacement",
+    "component": "Sensor assembly",
+    "downtime_h": "10.2"
+   }
+  ],
+  "last_pm_date": "2026-08-15"
+ },
+ {
+  "device_id": "USD-ICU-0020",
+  "device_type": "Ultrasound",
+  "manual_family": "Logiq",
+  "department": "ICU",
+  "age_years": 9.9693260678,
+  "base_alarm_rate": 0.3,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 193,
+  "location": "Bldg A \u00b7 Floor 3 \u00b7 Rm 332",
+  "maintenance_history": [
+   {
+    "date": "2026-06-06",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "9.0"
+   },
+   {
+    "date": "2026-06-01",
+    "action": "Network interface reseat/replace",
+    "component": "Network interface board",
+    "downtime_h": "8.5"
+   }
+  ],
+  "last_pm_date": "\u2014"
+ },
+ {
+  "device_id": "ANE-MEDS-0020",
+  "device_type": "Anesthesia",
+  "manual_family": "Ohmeda",
+  "department": "Med-Surg",
+  "age_years": 7.882600186,
+  "base_alarm_rate": 0.45,
+  "battery_powered": false,
+  "never_fail": false,
+  "pm_interval_days": 200,
+  "location": "Bldg A \u00b7 Floor 1 \u00b7 Rm 119",
+  "maintenance_history": [
+   {
+    "date": "2026-07-31",
+    "action": "Scheduled preventive maintenance",
+    "component": "",
+    "downtime_h": "0.5"
+   },
+   {
+    "date": "2026-07-30",
+    "action": "Power-supply isolation and swap",
+    "component": "Power supply unit",
+    "downtime_h": "7.2"
+   }
+  ],
+  "last_pm_date": "2026-07-31"
+ }
+]

@@ -1,0 +1,254 @@
+{
+ "IntelliVue": {
+  "fetched_at": 1788089663.688121,
+  "recalls": [
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP2. Product Number: M8102A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP5. Product Number: M8105A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP20. Product Number: M8001A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP30. Product Number: M8002A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP40. Product Number: M8003A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP50. Product Number: M8004A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP60. Product Number: M8005A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-10-31",
+    "firm": "Philips North America Llc",
+    "product": "IntelliVue MP70. Product Number: M8007A.",
+    "reason": "Potential issue where the IntelliVue monitors did not alarm.",
+    "status": "Open, Classified"
+   }
+  ]
+ },
+ "Dash": {
+  "fetched_at": 1788089665.625469,
+  "recalls": [
+   {
+    "date": "2018-08-31",
+    "firm": "GE Healthcare, LLC",
+    "product": "Dash 3000 Patient Monitoring System is used to monitor physiologic parameter data on adult, pediatric and neonatal patients.",
+    "reason": "The patient monitors may simultaneously restart as designed if all are connected to the same network and a network overload occurs for a prolonged time.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2018-08-31",
+    "firm": "GE Healthcare, LLC",
+    "product": "Dash 4000 Patient Monitoring System is used to monitor physiologic parameter data on adult, pediatric and neonatal patients.",
+    "reason": "The patient monitors may simultaneously restart as designed if all are connected to the same network and a network overload occurs for a prolonged time.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2013-12-05",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, Dash 3000, Dash 4000 and Dash 5000. Product Usage: The intended use of the system is to monitor physiologic parameter data on adult, pediatric an",
+    "reason": "Intermittent noise on ECG and/or Respiration waveforms associated with movement of the ECG cable connector on the DASH, PDM, and/or Tram Module. May result in reduced ECG, Respiration and arrhythmia detection performance.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2013-11-27",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, Dash 3000, Dash 4000 and Dash 5000 Patient Monitors, Dash Port2 Docking Station.",
+    "reason": "GE has become aware of multiple issues affecting the Dash 3000/4000/5000 Patient Monitor and Dash Port 2 Docking Station:\n\nDASH: \n1. Dash stops communicating on the Unity Network resulting in Loss of Monitoring at the CARESCAPE\" CIC Pro Central Station*.\n2. Dash displays distorted ECG waveforms in combination monitoring mode. \n3. Dash incorrectly becomes Time Master on the Unity Network.\n4.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2013-04-03",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, Dash 3000, Dash 4000 and Dash 5000.\n\nProduct Usage:  The intended use of the system is to monitor physiologic parameter data on adult, pediatric ",
+    "reason": "GE Healthcare has recently become aware of a potential safety issue due to intermittent noise on ECG and/or Respiration waveforms associated with movement of the ECG connector on your DASH, PDM, and/or Tram Module. \n\nECG and Respiration signal noise caused by DASH, PDM, and/or Tram ECG cable connector movement may result in reduced ECG, Respiration and arrhythmia detection performance.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2012-06-26",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, Dash 3000/4000/5000.\n\nThe Dash 3000/4000/5000 patient monitor is intended for use under the direct supervision of a licensed healthcare practitio",
+    "reason": "GE Healthcare has recently become aware of a potential issue due to an unexpected loss of Custom\nAutomatic NBP Measurement cycling associated with the Dash 3000/4000/5000 patient monitors.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2012-06-13",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, Dash 3000, Dash 4000 and Dash 5000 Physiological Patient Monitor and accessories.",
+    "reason": "GE has become aware of multiple issues affecting the Dash 3000/4000/5000 Patient Monitor. \n\nThese issues may occur when the Ethernet controller in the XPC823 CPU on the Dash and DashPort 2\nmotherboard functions intermittently. GE Healthcare has identified that these issues occur most often at sites with large Unity Network installations. It should be noted that the Dash 3000/4000/5000 patient m",
+    "status": "Terminated"
+   },
+   {
+    "date": "2011-07-05",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Healthcare, DASH 3000, 4000, 5000 Patient Monitors\r\n\r\nThe Dash 3000/4000/5000 patient monitor is intended for use under the direct supervision of a licensed ",
+    "reason": "GE Healthcare has recently become aware of an issue with the Dash 3000/4000/5000 patient monitors configured with the 802.11b wireless LAN option that may impact patient safety. \r\nThe Dash monitor may exhibit reboots on some networks when the 802.11b wireless LAN option is used to connect to the hospital wireless LAN infrastructure. This reboot results in a loss of patient monitoring for approxima",
+    "status": "Terminated"
+   }
+  ]
+ },
+ "MAC1200": {
+  "fetched_at": 1788089666.548268,
+  "recalls": []
+ },
+ "Logiq": {
+  "fetched_at": 1788089669.194489,
+  "recalls": [
+   {
+    "date": "2025-09-18",
+    "firm": "GE Medical Systems, LLC",
+    "product": "LOGIQ P10 series with software version R4.5.7 Model Number\n 5877534",
+    "reason": "The Ultrasound-Guided Attenuation Parameter (UGAP) measurement data may display inaccurate values representing liver steatosis. This could potentially lead to inappropriate clinical decisions impacting overall care.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-09-18",
+    "firm": "GE Medical Systems, LLC",
+    "product": "LOGIQ P10 R4.5 HD ultrasound system with system software version R4.5.7., Model Number 5877535",
+    "reason": "The Ultrasound-Guided Attenuation Parameter (UGAP) measurement data may display inaccurate values representing liver steatosis. This could potentially lead to inappropriate clinical decisions impacting overall care.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-09-18",
+    "firm": "GE Medical Systems, LLC",
+    "product": "LOGIQ P9 R4.5 ultrasound system with system software version R4.5.7., Model Number 5877533",
+    "reason": "The Ultrasound-Guided Attenuation Parameter (UGAP) measurement data may display inaccurate values representing liver steatosis. This could potentially lead to inappropriate clinical decisions impacting overall care.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2025-05-16",
+    "firm": "GE Medical Systems China Co., Ltd.",
+    "product": "GE Healthcare LOGIQ F R3 Ultrasound System, Model/Catalog Number 5943263, diagnostic ultrasound system",
+    "reason": "GE HealthCare has become aware that the Estimated Fetal Weight (EFW) measurement data feature on the Versana Premier R3 and LOGIQ F R3 series ultrasound systems can display previous obstetric patient data in the  Whizz report. This could potentially lead to an incorrect clinical decision due to inaccuracy in the fetal size and growth calculation.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2018-12-28",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE HEALTHCARE LOGIQ P6 Premium TruScan(TM) Imagining Technology:\n(a) Model BT09\n(b) Model BT07\nProduct Usage: The device is intended for use by a qualified phys",
+    "reason": "Increased temperature in the probe-head surface with LOGIQ P6 Model BT07 and BT09 scanners when used in specific types of scans and with specific probes.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2018-09-14",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE LOGIQ E10 Ultrasound System, Model #530000E10.\n\nThe device is intended for use by a qualified physician for ultrasound evaluation of Fetal/Obstetrics; Abdomi",
+    "reason": "There is a potential for an undetected over temperature condition on the trans-esophageal (TEE) probe leading to a possible burn injury.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2018-03-22",
+    "firm": "GE Medical Systems Ultrasound & Primary Care Diagnostics, LL",
+    "product": "GE LOGIQ E9 ultrasound system\n\nProduct Usage:\nThe device is intended for use by a qualified physician for ultrasound evaluation of Fetal; Abdominal; Pediatric; ",
+    "reason": "The system side of the power cord may break and expose the electrical conductors leading to the risk of shock.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2018-03-22",
+    "firm": "GE Medical Systems Ultrasound & Primary Care Diagnostics, LL",
+    "product": "GE LOGIQ 9 ultrasound system\n\nProduct Usage:\n\nThe device is intended for use by a qualified physician for ultrasound evaluation of Fetal; Abdominal; Pediatric; ",
+    "reason": "The system side of the power cord may break and expose the electrical conductors leading to the risk of shock.",
+    "status": "Terminated"
+   }
+  ]
+ },
+ "Bear1000": {
+  "fetched_at": 1788089669.952189,
+  "recalls": []
+ },
+ "Ohmeda": {
+  "fetched_at": 1788202272.828094,
+  "recalls": [
+   {
+    "date": "2023-05-19",
+    "firm": "GE Healthcare Finland Oy",
+    "product": "TruSignal Integrated Ear Sensor with Ohmeda Connector REF TS-E4-H; Oximeter",
+    "reason": "There is a potential reduction of energy reaching patient during defibrillation, potential contact with unintended voltage, or inaccurate measurement.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2020-09-17",
+    "firm": "GE Healthcare, LLC",
+    "product": "Aestiva/5 MRI Anesthesia System - Product Usage: The Aestiva/5 MRI Anesthesia System provides the functional feature set offered by the conventional Aestiva/5 t",
+    "reason": "Flow sensors could have damaged tubes in the form of small punctures or cuts.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2020-09-17",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Datex-Ohmeda Avance CS2 Anesthesia System - Product Usage: intended to provide general inhalation anesthesia and ventilatory support to a wide range of patie",
+    "reason": "Flow sensors could have damaged tubes in the form of small punctures or cuts.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2020-09-17",
+    "firm": "GE Healthcare, LLC",
+    "product": "GE Datex-Ohmeda Aisys CS2 Anesthesia System - Product Usage: is intended to provide general inhalation anesthesia and ventilatory support to a wide range of pat",
+    "reason": "Flow sensors could have damaged tubes in the form of small punctures or cuts.",
+    "status": "Open, Classified"
+   },
+   {
+    "date": "2018-09-27",
+    "firm": "GE Healthcare, LLC",
+    "product": "Aisys CS2 Anesthesia System.  Sold under the following product names:  AISYS, AISYS 10.X TO 11.X UPGRADE KIT DUTCH, AISYS 10.X TO 11.X UPGRADE KIT ENGLISH, AISY",
+    "reason": "Upgraded Aisys anesthesia devices and Aisys CS2 anesthesia devices with PSVPro Spontaneous Breathing Modes do not provide the PSVPro ventilation mode feature of transitioning to SIMV PCV backup ventilation mode. PSVPro Spontaneous Breathing Modes do not provide the feature of transitioning to SIMV PCV backup ventilation mode for a patient who stops spontaneous breathing if the PSVPro ventilation m",
+    "status": "Terminated"
+   },
+   {
+    "date": "2018-09-27",
+    "firm": "GE Healthcare, LLC",
+    "product": "Touchscreen display kit.  Sold under the following product names:  TOUCHSCREEN DISPLAY KIT 11.X ENGLISH FOR USA, TOUCHSCREEN DISPLAY KIT 11.X ENGLISH, TOUCHSCRE",
+    "reason": "Upgraded Aisys anesthesia devices and Aisys CS2 anesthesia devices with PSVPro Spontaneous Breathing Modes do not provide the PSVPro ventilation mode feature of transitioning to SIMV PCV backup ventilation mode. PSVPro Spontaneous Breathing Modes do not provide the feature of transitioning to SIMV PCV backup ventilation mode for a patient who stops spontaneous breathing if the PSVPro ventilation m",
+    "status": "Terminated"
+   },
+   {
+    "date": "2017-10-04",
+    "firm": "GE Healthcare, LLC",
+    "product": "DATEX-OHMEDA TEC 7 ANESTHESIA VAPORIZER\n\n Is designed for the metered delivery of specific inhalation anesthetic agents for use in continuous flow techniques of",
+    "reason": "Non-Conforming devices were shipped from the service center without proper evaluation and therefore may be nonconforming.",
+    "status": "Terminated"
+   },
+   {
+    "date": "2017-10-04",
+    "firm": "GE Healthcare, LLC",
+    "product": "DATEX-OHMEDA AISYS CS2 ALADIN2 CASSETTE\n\n Cassettes are intended to be used to deliver anesthetic agent.",
+    "reason": "Non-Conforming devices were shipped from the service center without proper evaluation and therefore may be nonconforming.",
+    "status": "Terminated"
+   }
+  ]
+ }
+}

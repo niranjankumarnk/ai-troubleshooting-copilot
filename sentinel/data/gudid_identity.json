@@ -1,0 +1,114 @@
+{
+ "IntelliVue": {
+  "fetched_at": 1788091093.955571,
+  "records": [
+   {
+    "brand_name": "IntelliVue XDS Software",
+    "company": "Philips Medizin Systeme B\u00f6blingen GmbH",
+    "model": "IntelliVue XDS Software",
+    "udi_di": "00884838092099",
+    "issuing_agency": "GS1"
+   },
+   {
+    "brand_name": "LW INTELLIVUE,3LD,PINCH,51\"AHA,INTERMED",
+    "company": "CURBELL MEDICAL PRODUCTS, INC.",
+    "model": "LDW-03BK-51AS-3000",
+    "udi_di": "00840828139984",
+    "issuing_agency": "GS1"
+   },
+   {
+    "brand_name": "PHILIPS IntelliVue MX600 patient monitor",
+    "company": "Philips Medizin Systeme B\u00f6blingen GmbH",
+    "model": "865242",
+    "udi_di": "00884838029095",
+    "issuing_agency": "GS1"
+   }
+  ]
+ },
+ "Dash": {
+  "fetched_at": 1788091094.7403252,
+  "records": []
+ },
+ "MAC1200": {
+  "fetched_at": 1788091095.5594602,
+  "records": []
+ },
+ "Logiq": {
+  "fetched_at": 1788091096.392865,
+  "records": [
+   {
+    "brand_name": "LOGIQ",
+    "company": "GE Ultrasound Korea Ltd.",
+    "model": "S8",
+    "udi_di": "00840682117753",
+    "issuing_agency": "GS1"
+   },
+   {
+    "brand_name": "LOGIQ",
+    "company": "GE Ultrasound Korea Ltd.",
+    "model": "S8 R4 to R4.5 UPG",
+    "udi_di": "00840682144254",
+    "issuing_agency": "GS1"
+   },
+   {
+    "brand_name": "LOGIQ",
+    "company": "GE Medical Systems (China) Co.,Ltd.",
+    "model": "V3",
+    "udi_di": "00840682106924",
+    "issuing_agency": "GS1"
+   }
+  ]
+ },
+ "Bear1000": {
+  "fetched_at": 1788091097.172363,
+  "records": [
+   {
+    "brand_name": "BEAR",
+    "company": "Bear-Ent, LLC",
+    "model": "7.38.11",
+    "udi_di": "G043738110",
+    "issuing_agency": "HIBCC"
+   },
+   {
+    "brand_name": "BEAR",
+    "company": "Bear-Ent, LLC",
+    "model": "1.12.52",
+    "udi_di": "G043112520",
+    "issuing_agency": "HIBCC"
+   },
+   {
+    "brand_name": "BEAR",
+    "company": "Bear-Ent, LLC",
+    "model": "6.21.83",
+    "udi_di": "G043621830",
+    "issuing_agency": "HIBCC"
+   }
+  ]
+ },
+ "Ohmeda": {
+  "fetched_at": 1788091098.024409,
+  "records": [
+   {
+    "brand_name": "HOSE ASSY,O2 DISS,OHMEDA",
+    "company": "PARKER-HANNIFIN CORPORATION",
+    "model": "8074",
+    "udi_di": "00816711023258",
+    "issuing_agency": "GS1"
+   },
+   {
+    "brand_name": "DATEX-OHMEDA",
+    "company": "Western Enterprises",
+    "model": "OMA-8652",
+    "udi_di": "B929OMA86520",
+    "issuing_agency": "HIBCC"
+   },
+   {
+    "brand_name": "Ohmeda",
+    "company": "TIDI PRODUCTS, LLC",
+    "model": "31538",
+    "udi_di": "00618125175215",
+    "issuing_agency": "GS1"
+   }
+  ]
+ }
+}
